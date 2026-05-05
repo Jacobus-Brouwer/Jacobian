@@ -1,6 +1,6 @@
 # gentoo-niri-dotfiles
 
-A Wayland-only Gentoo Linux setup running niri as compositor with DankMaterialShell (DMS) via Quickshell as the desktop shell. This combination is unusual enough that documentation is basically nonexistent — I spent 3.5 full days working through problems that had no documented solutions. This repo exists so the next person doesn't have to.
+A Wayland-only Gentoo Linux setup running niri as compositor with DankMaterialShell (DMS) via Quickshell as the desktop shell. This combination is unusual enough that documentation is basically nonexistent — I spent 3 days working through problems that had no documented solutions. This repo exists so the next person doesn't have to.
 
 If you're here because you're trying to run niri on Gentoo, or DMS on anything that isn't Arch or NixOS, this should save you a significant amount of time.
 
